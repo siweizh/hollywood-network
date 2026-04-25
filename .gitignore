@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Large unused dataset files (not needed by the app)
+data/crew.csv
+data/reviews.csv
+data/name.basics.tsv
+
+# macOS
+.DS_Store
+
+# Streamlit local cache
+.streamlit/secrets.toml
